@@ -38,6 +38,12 @@
 
 ---
 
+### 🔗 Clase 11  1/12/2026
+👉 **[Ver Grabación y Resumen en Microsoft Teams](https://cesdenet-my.sharepoint.com/:v:/g/personal/syosa_cesde_net/IQAu7vd71EUTSINZRdMmMx6GAQvWbT-uQe8VesCLwBNYxbE?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=r1adJ5)**
+
+---
+
+
 
 
 ###  Recomendaciones para el estudio de la sesión
